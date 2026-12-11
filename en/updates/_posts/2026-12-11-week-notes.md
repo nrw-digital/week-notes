@@ -11,9 +11,9 @@ description: Career speed dating and CMS upgrades
 Laura took part in a careers speed dating event for NRW placements in Builth Wells this week. Here's how she found the experience, in her own words:
 
 > Just took part in a 'careers speed dating' event in Builth Wells for an NRW placement engagement session. There was a panel this morning on NRW roles, then the speed dating where placements spoke to us about our career paths and what we do (before being forced to rotate the room). 
- 
+>
 > It was really interesting meeting them—none of them had really thought about the website before, so talking through why clear, accessible content matters was actually fun. There were a few from waste there too, with lots of praise for Sam and the work she’s done! One placement in waste was really into the user journey for digital waste tracking (I think) and had been doing loads of thinking about the user experience.
- 
+> 
 > I don't love networking, but the format made it much less painful and the free lunch helped. Hearing what's going on across the org was really nice—would love to see something for everyone, not just placements.
 
 ## CMS upgrade: better editing, accessibility and security
